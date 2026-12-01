@@ -1,6 +1,7 @@
 {
+	"capabilities": ["pbr"],
 	"format_version": 2,
-	"metadata": {
+	"metadata": {"product_type": "addon",
 		"authors": [
 			"Dorios Studios"
 		]
@@ -11,7 +12,7 @@
 		"min_engine_version": [
 			1,
 			21,
-			90
+			120
 		],
 		"uuid": "6b73e899-731b-4fc6-a3e9-45da4f00efa0",
 		"version": [
